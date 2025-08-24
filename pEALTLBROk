@@ -1,0 +1,15 @@
+import random
+
+def sum_of_dice_rolls():
+    dice_1 = random.randint(1, 6)
+    dice_2 = random.randint(1, 6)
+    return dice_1 + dice_2
+
+num_rolls = 10
+sum_results = []
+
+for _ in range(num_rolls):
+    sum_results.append(sum_of_dice_rolls())
+
+average_sum = sum(sum_results) / num_rolls
+print("Average sum of dice rolls:", average_sum)
